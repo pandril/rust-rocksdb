@@ -86,3 +86,4 @@ Enable the `lto` feature to enable link-time optimization. It will compile rocks
 > On the rust side you should use `RUSTFLAGS="-Clinker-plugin-lto -Clinker=clang -Clink-arg=-fuse-ld=lld"`.
 
 Check the [Rust documentation](https://doc.rust-lang.org/rustc/linker-plugin-lto.html) for more information.
+## espero que sea en español para entender
